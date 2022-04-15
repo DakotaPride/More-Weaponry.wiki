@@ -1,1 +1,0 @@
-More Weaponry v1.18.4+
