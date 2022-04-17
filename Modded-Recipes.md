@@ -1,1 +1,1 @@
-![Cirtict Forge Recipe](https://i.imgur.com/HUPn5Fv.png)
+![Cirtict Forge Recipe](https://i.imgur.com/XCmFddF.png)
